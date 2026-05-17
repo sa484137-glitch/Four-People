@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campushire</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar" id="my Topnav"></nav>
+    <a href="#home">Beranda</a>
+    <a href="#fitur">Fitur</a>
+    <a href="#">Login</a>
+    <a href="#registrasi">Registrasi</a>
+    <a href="#mahasiswa">Cari Lowongan</a>
+    <a href="#perusahaan">Pasang Lowongan</a>
+    <a href="script.js:void(0);" class="icon"
+    onclick="toggleMenu()">☰</a>
+</nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Temukan kerja fleksibel, sesuai jadwal kuliah.</h1>
+    <p>Platform part-time mahasiswa untuk mencari kerja dan memposting lowongan untuk UMKM.</p>
+  </div> 
+  <img src="assets/hero.png"
+class="hero-image" alt="Hero">
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+<section class="features" id="fitur">
+  <h2>Fitur Utama</h2>
+  <div class="cards">
+    <div class="card">Cari kerja part-time</div>
+    <div class="card">Pasang lowongan</div>
+    <div class="card">Dasboard</div>
+  </div>
+</section>
+
+<section class="auth" id="login">
+  <h2>Login</h2>
+  <div class="form-box">
+    <input type="text" placeholder="Email">
+    <input type="password" placeholder="Password">
+    <button>Login</button>
+  </div>
+</section>
+
+<section class="auth" id="register">
+  <h2>Register</h2>
+  <div class="form-box">
+    <select>
+      <option>Pilih Role</option>
+      <option>Mahasiswa</option>
+      <option>Perusahaan / UMKM</option>
+    </select>
+    <input type="text" placeholder="Nama Lengkap">
+    <input type="text" placeholder="Email">
+    <input type="text" placeholder="Nomor HP">
+    <input type="password" placeholder="Password">
+    <button>Daftar</button>
+  </div>
+</section>
+
+<section class="dashboard-section">
+  <h2>Dashboard Mahasiswa</h2>
+  <div class="dashboard-grid">
+    <div class="dash-card">Beranda</div>
+    <div class="dash-card">Upload CV</div>
+    <div class="dash-card">Lamaran Saya</div>
+    <div class="dash-card">Pesan</div>
+    <div class="dash-card">Notifikasi</div>
+    <div class="dash-card">Profil Saya</div>
+    <div class="dash-card">Cari Lowongan</div>
+    <div class="dash-card">Lowongan Tersimpan</div>
+    <div class="dash-card">Riwayat Kerja</div>
+    <div class="dash-card">Bantuan</div>
+  </div>
+</section>
+
+<section class="dashboard-section">
+  <h2>Dashboard Perusahaan</h2>
+  <div class="dashboard-grid">
+    <div class="dash-card">Beranda</div>
+    <div class="dash-card">Pasang Lowongan</div>
+    <div class="dash-card">Kandidat Masuk</div>
+    <div class="dash-card">Cari Kandidat</div>
+    <div class="dash-card">Pesan</div>
+    <div class="dash-card">Pembayaran</div>
+    <div class="dash-card">Profil Perusahaan</div>
+    <div class="dash-card">Notifikasi</div>
+    <div class="dash-card">Bantuan</div>
+    <div class="dash-card">Shortlist Kandidat</div>
+    <div class="dash-card">Lowongan Saya</div>
+  </div>
+</section>
+
+<section class="job-section">
+  <h2>Lowongan Terbaru</h2>
+  <div class="job-list">
+    <div class="job-card">
+      <h3>Kasir Part-Time</h3>
+      <p>UMKM Toko XYZ</p>
+      <p>Lokasi: Tanjung Pinang</p>
+      <p>Gaji: Rp50.000/hari</p>
+    </div>
+
+    <div class="job-card">
+      <h3>Admin Media Sosial</h3>
+      <p>Startup Lokal</p>
+      <p>Remote</p>
+      <p>Gaji: Rp1.000.000/bulan</p>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+<p>© 2026 CampusHire - Platform Part-Time Mahasiswa</p>
+</footer>
+
+<button
+onclick="location.href='#mahasiswa '
+">Cari Lowongan</button>
+<button 
+onclick="location.href='#perusahaan'">Pasang Lowongan</button>
+
+<button
+onclick="showSection('login')">Login</button>
+<button
+onclick="showSection('registrasi')">Registrasi</button>
+
+<div id="Login"
+class="auth-box">...</div>>
+<div id="registrasi"
+class="auth-box">...</div>
+
+
